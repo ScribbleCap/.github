@@ -8,8 +8,8 @@
 and PDFs on Linux, Windows and macOS.
 
 - Arrows, shapes, text, highlighter, stamps, pixelate and redact
-- Opens PNG, JPEG, HEIF/AVIF, WebP, TIFF, BMP, GIF, SVG and PDF
-- Saved files stay normal images and PDFs, and you can still edit them later
+- Opens PNG, JPEG, WebP, AVIF, TIFF, BMP, GIF, SVG and PDF, plus HEIC where your system can read it
+- Saved files stay normal images, and you can still edit them later (saving into PDFs is planned)
 - Written in Rust with Tauri
 
 🚧 Early development: see the [roadmap](https://github.com/ScribbleCap/scribblecap/blob/main/docs/roadmap.md)
